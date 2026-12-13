@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Espaço de Inovação Pedagógica</title>
+<meta name="claude:search" content="Website em português, Recurso Educativo Aberto para formação e apoio a docentes. Apresenta metodologias ativas, tecnologias imersivas (EON-XR e Body Interact), uma atividade prática e um planeador de atividades com perguntas de reflexão.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+body{margin:0}[hidden]{display:none!important}:root{color-scheme:light}
+/* Layout: cabeçalho com navegação fixa, cinco vistas; o triângulo de alinhamento é a assinatura */
+:root{--bg:#f3f6fb;--surface:#fff;--fg:#17203a;--muted:#56607a;--line:#d5dcea;--brand:#2b3fbf;--on-brand:#fff;--sun:#ffc43d;--on-sun:#231a00;--soft:#e6eafb;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Atkinson Hyperlegible",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1424;--surface:#181f35;--fg:#e9edf8;--muted:#a5aec8;--line:#2d3654;--brand:#9dabff;--on-brand:#0f1424;--soft:#232c4d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1424;--surface:#181f35;--fg:#e9edf8;--muted:#a5aec8;--line:#2d3654;--brand:#9dabff;--on-brand:#0f1424;--soft:#232c4d;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:1.0625rem/1.6 var(--body)}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.8rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800}
+h3{font-size:1.4rem}h4{font-size:1.05rem;margin-top:1.4em}
+p{max-width:65ch;margin:0 0 1em}
+a{color:var(--brand)}
+.top{padding-block:1.25rem .75rem;display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:space-between;align-items:center}
+.logo{font:800 1.05rem var(--display)}
+.tag{background:var(--sun);color:var(--on-sun);border-radius:99px;padding:.15rem .75rem;font-size:.85rem;font-weight:700}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
+nav .wrap{display:flex;gap:.25rem;overflow-x:auto}
+nav a{padding:.8rem .7rem;white-space:nowrap;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--fg);border-color:var(--brand);font-weight:700}
+main{padding-block:2.5rem 3rem}
+.lead{font-size:1.2rem;color:var(--muted)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:2rem;align-items:center}
+.btn{display:inline-block;font:700 1rem var(--body);border:2px solid var(--brand);border-radius:.5rem;padding:.6rem 1.1rem;background:var(--brand);color:var(--on-brand);text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--brand)}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+svg{width:100%;height:auto;max-width:28rem;justify-self:center}
+svg text{fill:var(--fg);font:700 15px var(--body)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.25rem;margin-top:1.5rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.4rem;min-width:0}
+.objs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:0 2rem}
+.objs li{border-top:2px solid var(--fg);padding:.8rem 0 1.2rem}
+.split{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:1.5rem;margin-top:1.5rem}
+.tabs{display:flex;flex-direction:column;gap:.4rem;align-self:start}
+.tabs button{font:inherit;text-align:left;padding:.7rem .9rem;border-radius:.5rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;line-height:1.3}
+.tabs button[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand);font-weight:700}
+[role=tabpanel]{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.6rem}
+@media(max-width:44rem){.split{grid-template-columns:minmax(0,1fr)}}
+dl{margin:1.5rem 0 0}dl div{border-top:1px solid var(--line);padding:.8rem 0}dt{font-weight:700}dd{margin:0}
+.steps li{margin-bottom:.35rem}
+.feat{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;background:var(--sun);color:var(--on-sun);border-radius:.75rem;padding:1.5rem;margin-top:2rem}
+.feat h3,.feat p{margin:0}.feat .btn{background:var(--on-sun);border-color:var(--on-sun);color:#fff}
+.feat :focus-visible{outline-color:var(--on-sun)}
+.note{background:var(--soft);border-radius:.6rem;padding:1rem 1.2rem;margin-top:1.5rem}
+.check{display:flex;gap:.7rem;align-items:flex-start;padding:.7rem 0;border-top:1px solid var(--line)}
+input[type=checkbox]{width:1.2rem;height:1.2rem;margin-top:.2rem;flex:none;accent-color:var(--brand)}
+progress{width:100%;accent-color:var(--brand)}
+label.f{display:block;font-weight:700;margin-top:1rem}
+.f small{display:block;font-weight:400;color:var(--muted)}
+input[type=text],select,textarea{width:100%;font:inherit;padding:.6rem .7rem;margin-top:.3rem;border:1px solid var(--line);border-radius:.5rem;background:var(--bg);color:var(--fg)}
+textarea{min-height:5rem;resize:vertical}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:0.95rem/1.55 var(--body);background:var(--bg);border-radius:.5rem;padding:1rem}
+footer{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header class="wrap top"><span class="logo">Espaço de Inovação Pedagógica</span><span class="tag">Recurso Educativo Aberto</span></header>
+<nav aria-label="Áreas do website"><div class="wrap">
+<a href="#inicio">Início</a><a href="#metodologias">Metodologias ativas</a><a href="#tecnologias">Tecnologias imersivas</a><a href="#experimentar">Experimentar</a><a href="#planear">Planear e refletir</a>
+</div></nav>
+<main class="wrap">
+
+<section data-view="inicio">
+<div class="hero">
+<div><h1>Espaço de Inovação Pedagógica</h1>
+<p class="lead">Formação e apoio a docentes que querem envolver os estudantes em aprendizagens ativas, com tecnologia ao serviço da pedagogia.</p>
+<div class="row"><a class="btn" href="#planear">Planear uma atividade</a><a class="btn alt" href="#metodologias">Explorar metodologias</a></div></div>
+<svg viewBox="0 0 360 300" role="img" aria-label="Triângulo de alinhamento entre objetivos, metodologias e tecnologias, com a reflexão ao centro">
+<path d="M180 55L55 235H305Z" fill="none" stroke="var(--brand)" stroke-width="3"/>
+<circle cx="180" cy="55" r="17" fill="var(--sun)"/><circle cx="55" cy="235" r="17" fill="var(--brand)"/><circle cx="305" cy="235" r="17" fill="var(--brand)"/>
+<circle cx="180" cy="175" r="44" fill="var(--soft)"/><text x="180" y="180" text-anchor="middle">Reflexão</text>
+<text x="180" y="25" text-anchor="middle">Objetivos</text><text x="65" y="278" text-anchor="middle">Metodologias</text><text x="295" y="278" text-anchor="middle">Tecnologias</text>
+</svg></div>
+<div class="feat"><div><h3>Biblioteca de metodologias na EON-XR</h3><p>Explore o recurso imersivo deste espaço e experimente a atividade prática.</p></div><a class="btn" href="https://share.eon-xr.com/lesson/632/1169474" target="_blank" rel="noopener">Abrir na EON-XR</a></div>
+<p style="margin-top:.75rem"><a href="#experimentar">Ver a atividade prática</a></p>
+<h2 style="margin-top:2.5rem">O que pretendemos</h2>
+<ul class="objs">
+<li><h3>Dar a conhecer</h3>Apresentar metodologias pedagógicas ativas, com passos e exemplos aplicáveis.</li>
+<li><h3>Experimentar</h3>Proporcionar contacto prático com tecnologias imersivas, como a EON-XR e o Body Interact.</li>
+<li><h3>Planear</h3>Apoiar o desenho de atividades em que objetivos, estratégias e avaliação estão alinhados.</li>
+<li><h3>Refletir</h3>Incentivar a análise da prática e a partilha entre docentes.</li>
+</ul>
+</section>
+
+<section data-view="metodologias" hidden>
+<h2>Metodologias pedagógicas ativas</h2>
+<p class="lead">O estudante analisa, decide, cria e explica. O docente desenha o percurso, acompanha e dá feedback.</p>
+<div class="split"><div role="tablist" aria-label="Metodologias" aria-orientation="vertical" class="tabs"><button role="tab" id="t-pbl" aria-controls="p-pbl" aria-selected="true" tabindex="0">Aprendizagem baseada em problemas</button><button role="tab" id="t-pjbl" aria-controls="p-pjbl" aria-selected="false" tabindex="-1">Aprendizagem baseada em projetos</button><button role="tab" id="t-fc" aria-controls="p-fc" aria-selected="false" tabindex="-1">Sala de aula invertida</button><button role="tab" id="t-gam" aria-controls="p-gam" aria-selected="false" tabindex="-1">Gamificação</button><button role="tab" id="t-col" aria-controls="p-col" aria-selected="false" tabindex="-1">Aprendizagem colaborativa</button></div><div><article role="tabpanel" id="p-pbl" aria-labelledby="t-pbl" >
+<h3>Aprendizagem baseada em problemas</h3><p class="lead">Parte-se de um problema aberto e realista. Os estudantes identificam o que já sabem, o que lhes falta saber e constroem uma resposta fundamentada.</p>
+<h4>Como pôr em prática</h4><ol class="steps"><li>Apresentar uma situação-problema sem solução única</li><li>Registar factos, hipóteses e questões de aprendizagem</li><li>Pesquisar autonomamente e partilhar no grupo</li><li>Propor uma solução e avaliar o percurso</li></ol>
+<dl><div><dt>Exemplo</dt><dd>Em Enfermagem, um grupo recebe o caso de um doente com dispneia súbita e tem de justificar as prioridades de intervenção.</dd></div><div><dt>Com tecnologia imersiva</dt><dd>Usar um cenário do Body Interact como problema de partida, ou como teste final das hipóteses.</dd></div><div><dt>Como avaliar</dt><dd>Grelha de raciocínio, justificação das decisões e autoavaliação.</dd></div></dl></article><article role="tabpanel" id="p-pjbl" aria-labelledby="t-pjbl" hidden>
+<h3>Aprendizagem baseada em projetos</h3><p class="lead">Os estudantes desenvolvem um produto ou intervenção ao longo de várias semanas, para responder a uma necessidade concreta.</p>
+<h4>Como pôr em prática</h4><ol class="steps"><li>Definir uma questão orientadora e o público do produto</li><li>Planear tarefas, papéis e prazos</li><li>Criar versões intermédias e recolher feedback</li><li>Apresentar publicamente e refletir</li></ol>
+<dl><div><dt>Exemplo</dt><dd>Em Biologia, cada equipa cria um recurso de anatomia destinado a estudantes do ensino secundário.</dd></div><div><dt>Com tecnologia imersiva</dt><dd>Construir na EON-XR uma lição 3D anotada como produto do projeto.</dd></div><div><dt>Como avaliar</dt><dd>Rubrica do produto, marcos intermédios e avaliação entre pares.</dd></div></dl></article><article role="tabpanel" id="p-fc" aria-labelledby="t-fc" hidden>
+<h3>Sala de aula invertida</h3><p class="lead">O primeiro contacto com os conteúdos acontece antes da aula. O tempo presencial fica para aplicar, discutir e esclarecer dúvidas.</p>
+<h4>Como pôr em prática</h4><ol class="steps"><li>Disponibilizar um recurso curto (vídeo, texto ou modelo 3D)</li><li>Pedir uma verificação rápida de compreensão</li><li>Ajustar a aula às dificuldades detetadas</li><li>Aplicar em casos ou exercícios, com apoio do docente</li></ol>
+<dl><div><dt>Exemplo</dt><dd>Antes da aula, os estudantes exploram um modelo do coração e respondem a três perguntas. Na aula, analisam casos clínicos.</dd></div><div><dt>Com tecnologia imersiva</dt><dd>Preparação autónoma na EON-XR; simulação em grupo com o Body Interact na aula.</dd></div><div><dt>Como avaliar</dt><dd>Questionário prévio, desempenho na aplicação e síntese final.</dd></div></dl></article><article role="tabpanel" id="p-gam" aria-labelledby="t-gam" hidden>
+<h3>Gamificação</h3><p class="lead">Elementos de jogo (desafios, níveis, progressão, feedback imediato) são usados em contextos de aprendizagem, ao serviço de objetivos claros.</p>
+<h4>Como pôr em prática</h4><ol class="steps"><li>Escolher o comportamento de aprendizagem a incentivar</li><li>Criar missões com dificuldade crescente</li><li>Dar feedback imediato e permitir novas tentativas</li><li>Valorizar a progressão e a cooperação, mais do que o ranking</li></ol>
+<dl><div><dt>Exemplo</dt><dd>Um percurso de três missões sobre segurança laboratorial, em que cada uma desbloqueia a seguinte.</dd></div><div><dt>Com tecnologia imersiva</dt><dd>Missões de identificação de estruturas na EON-XR ou desafios com casos sucessivos no Body Interact.</dd></div><div><dt>Como avaliar</dt><dd>Evidências por missão e reflexão sobre os erros.</dd></div></dl></article><article role="tabpanel" id="p-col" aria-labelledby="t-col" hidden>
+<h3>Aprendizagem colaborativa</h3><p class="lead">Pequenos grupos trabalham com interdependência positiva: cada pessoa tem um contributo necessário e todos respondem pelo resultado.</p>
+<h4>Como pôr em prática</h4><ol class="steps"><li>Definir uma tarefa que exija vários contributos</li><li>Atribuir papéis rotativos</li><li>Combinar momentos individuais e de grupo</li><li>Analisar o funcionamento do grupo no final</li></ol>
+<dl><div><dt>Exemplo</dt><dd>Método jigsaw: cada estudante torna-se especialista num sistema do corpo e ensina os colegas.</dd></div><div><dt>Com tecnologia imersiva</dt><dd>Um grupo decide em conjunto num caso do Body Interact, com papéis de líder, registo e comunicação.</dd></div><div><dt>Como avaliar</dt><dd>Contributo individual, produto coletivo e avaliação entre pares.</dd></div></dl></article></div></div>
+</section>
+
+<section data-view="tecnologias" hidden>
+<h2>Tecnologias imersivas</h2>
+<p class="lead">São úteis quando permitem ver, manipular ou decidir o que seria difícil, caro ou arriscado em contexto real.</p>
+<div class="grid">
+<article class="card"><h3>EON-XR</h3><p>Plataforma de realidade aumentada e virtual para criar e explorar lições com modelos 3D e ambientes 360°, sem programar. Funciona em computador, telemóvel, tablet e equipamentos de realidade virtual.</p>
+<h4>Potencial pedagógico</h4><ul><li>Visualizar estruturas e processos em três dimensões</li><li>Anotar, narrar e incluir questões de avaliação</li><li>Pôr os estudantes a criar as suas próprias lições</li></ul>
+<h4>Exemplos de utilização</h4><ul><li><b>Anatomia:</b> explorar o coração e legendar o percurso do sangue</li><li><b>Engenharia:</b> identificar os componentes de um motor e prever falhas</li><li><b>Património:</b> analisar um objeto histórico e justificar a sua função</li></ul>
+<p><a href="https://eonreality.com/eon-xr/" target="_blank" rel="noopener">Página oficial da EON-XR</a></p></article>
+<article class="card"><h3>Body Interact</h3><p>Simulador de doentes virtuais para treinar o raciocínio clínico e a tomada de decisão. O estado do doente evolui em tempo real em função das ações de quem aprende.</p>
+<h4>Potencial pedagógico</h4><ul><li>Praticar em segurança e aprender com o erro</li><li>Recolher história clínica, examinar, pedir exames e intervir</li><li>Fazer o debriefing a partir do relatório das ações realizadas</li></ul>
+<h4>Exemplos de utilização</h4><ul><li><b>Enfermagem:</b> avaliação ABCDE de um doente em deterioração</li><li><b>Medicina:</b> consulta com formulação de hipóteses diagnósticas</li><li><b>Trabalho em equipa:</b> resolução de um caso com papéis atribuídos e discussão final</li></ul>
+<p><a href="https://bodyinteract.com/" target="_blank" rel="noopener">Página oficial do Body Interact</a></p></article>
+</div>
+<div class="note"><b>Antes de usar em aula:</b> confirme licenças e contas, teste o equipamento e a rede, garanta alternativas acessíveis (por exemplo, para quem sente desconforto com óculos de realidade virtual) e verifique as regras de proteção de dados da instituição.</div>
+</section>
+
+<section data-view="experimentar" hidden>
+<h2>Experimentar</h2>
+<p class="lead">Explore a biblioteca de metodologias na EON-XR e realize a atividade prática. Reserve cerca de 30 minutos.</p>
+<div class="feat"><div><h3>Comece aqui: biblioteca de metodologias</h3><p>Abre num novo separador. Se a EON-XR pedir, inicie sessão com a sua conta.</p></div><a class="btn" href="https://share.eon-xr.com/lesson/632/1169474" target="_blank" rel="noopener">Abrir na EON-XR</a></div>
+<div class="grid">
+<div class="card"><h3>Para orientar a exploração</h3><ul><li>Que objetivo de aprendizagem serve este recurso?</li><li>O que faz o estudante, além de observar?</li><li>O que adaptaria à sua unidade curricular?</li></ul></div>
+<div class="card"><h3>Atividade prática</h3><p>Desenhe um momento de aprendizagem de 15 minutos com um recurso da biblioteca.</p>
+<progress id="prog" max="5" value="0" aria-label="Progresso da atividade"></progress><div id="progtxt" aria-live="polite">0 de 5 passos</div>
+<label class="check"><input type="checkbox" id="c1">Explorar um recurso da biblioteca e rodar, ampliar e consultar as anotações.</label>
+<label class="check"><input type="checkbox" id="c2">Escrever um objetivo de aprendizagem que o recurso ajude a atingir.</label>
+<label class="check"><input type="checkbox" id="c3">Escolher uma metodologia ativa e definir a tarefa do estudante.</label>
+<label class="check"><input type="checkbox" id="c4">Decidir que evidência mostrará que o objetivo foi alcançado.</label>
+<label class="check"><input type="checkbox" id="c5">Partilhar a proposta com um colega e melhorá-la com o feedback.</label>
+<div class="row"><a class="btn" href="#planear">Registar no planeador</a></div></div>
+</div>
+</section>
+
+<section data-view="planear" hidden>
+<h2>Planear e refletir</h2>
+<p class="lead">Comece pelo que os estudantes devem ser capazes de fazer, decida como o vai verificar e só depois escolha a atividade e a tecnologia.</p>
+<form id="plan">
+<div class="grid">
+<div class="card"><h3>1. Desenhar a atividade</h3>
+<label class="f">Título da atividade<input type="text" id="titulo"></label>
+<label class="f">Objetivo de aprendizagem<small>"No final, o estudante será capaz de…" Use um verbo observável: identificar, explicar, aplicar, analisar, avaliar, criar.</small><textarea id="objetivo"></textarea></label>
+<label class="f">Evidência e avaliação<small>O que vai observar ou recolher?</small><textarea id="avaliacao"></textarea></label>
+<label class="f">Metodologia<select id="metodo"><option value="">Escolher…</option><option>Aprendizagem baseada em problemas</option><option>Aprendizagem baseada em projetos</option><option>Sala de aula invertida</option><option>Gamificação</option><option>Aprendizagem colaborativa</option></select></label>
+<label class="f">Tecnologia<small>Só se acrescentar valor ao objetivo.</small><select id="tec"><option value="">Escolher…</option><option>Sem tecnologia imersiva</option><option>EON-XR</option><option>Body Interact</option></select></label>
+<label class="f">Sequência<small>Antes, durante e depois da aula, com tempos.</small><textarea id="seq"></textarea></label></div>
+<div class="card"><h3>2. Refletir sobre a prática</h3>
+<label class="f">O que correu bem e que evidências o mostram?<textarea id="r1"></textarea></label>
+<label class="f">Onde tiveram os estudantes mais dificuldades?<textarea id="r2"></textarea></label>
+<label class="f">A tecnologia ajudou a atingir o objetivo? Porquê?<textarea id="r3"></textarea></label>
+<label class="f">Que mudança vai fazer da próxima vez?<textarea id="r4"></textarea></label>
+<h4>Verificar o alinhamento</h4>
+<label class="check"><input type="checkbox" id="a1">A tarefa pede o mesmo que o verbo do objetivo.</label>
+<label class="check"><input type="checkbox" id="a2">A avaliação recolhe evidência desse desempenho.</label>
+<label class="check"><input type="checkbox" id="a3">Há feedback a tempo de o estudante melhorar.</label>
+<label class="check"><input type="checkbox" id="a4">Todos os estudantes conseguem participar.</label></div>
+</div></form>
+<div class="card" style="margin-top:1.25rem"><h3>O seu plano</h3><p>O que escreve fica guardado apenas neste navegador, quando este o permite. Copie o plano para o conservar ou partilhar.</p>
+<pre id="out"></pre><div class="row"><button class="btn" id="copy" type="button">Copiar plano</button><button class="btn alt" id="clear" type="button">Limpar</button><span id="msg" role="status"></span></div></div>
+</section>
+</main>
+<footer class="wrap">Espaço de Inovação Pedagógica · Recurso Educativo Aberto para formação e apoio a docentes. <p style="margin-top:.75rem"><b>Licença:</b> © 2026 Espaço de Inovação Pedagógica. Os textos e o esquema deste website estão disponíveis sob a licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-pt" target="_blank" rel="license noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>. Pode partilhar e adaptar, desde que indique a autoria, a licença e as alterações feitas.</p><p>A licença não abrange as plataformas, os recursos alojados na EON-XR nem as marcas EON-XR e Body Interact, que pertencem aos respetivos proprietários.</p></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const views=[...document.querySelectorAll("[data-view]")];
+function route(){const h=location.hash.slice(1);const v=views.some(s=>s.dataset.view===h)?h:"inicio";
+views.forEach(s=>s.hidden=s.dataset.view!==v);
+document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+const tabs=[...document.querySelectorAll("[role=tab]")];
+function pick(t){tabs.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;$(x.getAttribute("aria-controls")).hidden=!on})}
+tabs.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=ev=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[ev.key];if(d){ev.preventDefault();const n=tabs[(i+d+tabs.length)%tabs.length];pick(n);n.focus()}}});
+const fields=[...document.querySelectorAll("#plan input,#plan select,#plan textarea,[id^=c][type=checkbox]")];
+const KEY="eip-plano";
+try{const s=JSON.parse(localStorage.getItem(KEY)||"{}");fields.forEach(f=>{if(f.id in s)f.type==="checkbox"?f.checked=s[f.id]:f.value=s[f.id]})}catch(_){}
+function update(){const g=id=>$(id).value.trim()||"(por preencher)";
+$("out").textContent=[["Atividade","titulo"],["Objetivo","objetivo"],["Avaliação","avaliacao"],["Metodologia","metodo"],["Tecnologia","tec"],["Sequência","seq"],["O que correu bem","r1"],["Dificuldades","r2"],["Contributo da tecnologia","r3"],["Próxima mudança","r4"]].map(([l,i])=>l+": "+g(i)).join("\n")+"\nAlinhamento: "+["a1","a2","a3","a4"].filter(i=>$(i).checked).length+" de 4 critérios verificados";
+const n=[1,2,3,4,5].filter(i=>$("c"+i).checked).length;$("prog").value=n;$("progtxt").textContent=n+" de 5 passos";
+try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries(fields.map(f=>[f.id,f.type==="checkbox"?f.checked:f.value]))))}catch(_){}}
+fields.forEach(f=>f.addEventListener("input",update));update();
+$("plan").addEventListener("submit",ev=>ev.preventDefault());
+$("copy").onclick=()=>{const fail=()=>{getSelection().selectAllChildren($("out"));$("msg").textContent="Texto selecionado. Copie com Ctrl+C ou pelo menu."};
+try{navigator.clipboard.writeText($("out").textContent).then(()=>$("msg").textContent="Plano copiado",fail)}catch(_){fail()}};
+let armed=false;$("clear").onclick=()=>{if(!armed){armed=true;$("clear").textContent="Confirmar limpeza";return}
+$("plan").reset();armed=false;$("clear").textContent="Limpar";$("msg").textContent="Plano limpo";update()};
+</script>
+</body>
+</html>
