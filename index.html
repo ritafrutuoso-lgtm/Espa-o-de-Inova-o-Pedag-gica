@@ -55,6 +55,7 @@ dl{margin:1.5rem 0 0}dl div{border-top:1px solid var(--line);padding:.8rem 0}dt{
 .feat{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;background:var(--sun);color:var(--on-sun);border-radius:.75rem;padding:1.5rem;margin-top:2rem}
 .feat h3,.feat p{margin:0}.feat .btn{background:var(--on-sun);border-color:var(--on-sun);color:#fff}
 .feat :focus-visible{outline-color:var(--on-sun)}
+table{border-collapse:collapse;width:100%;background:var(--surface)}th,td{border:1px solid var(--line);padding:.6rem .8rem;text-align:left;vertical-align:top}
 .note{background:var(--soft);border-radius:.6rem;padding:1rem 1.2rem;margin-top:1.5rem}
 .check{display:flex;gap:.7rem;align-items:flex-start;padding:.7rem 0;border-top:1px solid var(--line)}
 input[type=checkbox]{width:1.2rem;height:1.2rem;margin-top:.2rem;flex:none;accent-color:var(--brand)}
@@ -71,7 +72,7 @@ footer{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted);
 
 <header class="wrap top"><span class="logo">Espaço de Inovação Pedagógica</span><span class="tag">Recurso Educativo Aberto</span></header>
 <nav aria-label="Áreas do website"><div class="wrap">
-<a href="#inicio">Início</a><a href="#metodologias">Metodologias ativas</a><a href="#tecnologias">Tecnologias imersivas</a><a href="#experimentar">Experimentar</a><a href="#planear">Planear e refletir</a>
+<a href="#inicio">Início</a><a href="#metodologias">Metodologias ativas</a><a href="#tecnologias">Tecnologias imersivas</a><a href="#moodle">Guia Moodle</a><a href="#experimentar">Experimentar</a><a href="#planear">Planear e refletir</a>
 </div></nav>
 <main class="wrap">
 
@@ -134,20 +135,31 @@ footer{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted);
 <div class="note"><b>Antes de usar em aula:</b> confirme licenças e contas, teste o equipamento e a rede, garanta alternativas acessíveis (por exemplo, para quem sente desconforto com óculos de realidade virtual) e verifique as regras de proteção de dados da instituição.</div>
 </section>
 
+<section data-view="moodle" hidden>
+<h2>Formatos organizacionais no Moodle</h2>
+<p class="lead">Guião prático para escolher, configurar e estruturar uma unidade curricular. Destina-se a docentes que estão a iniciar a utilização do Moodle.</p>
+<div class="feat"><div><h3>Guião completo (PDF, 13 páginas)</h3><p>Tutoriais passo a passo, modelos, lista de verificação e um prompt reutilizável.</p></div><a class="btn" href="guia-formatos-moodle.pdf" target="_blank" rel="noopener">Abrir o guião</a></div>
+<h3 style="margin-top:2.5rem">Que formato testar primeiro?</h3>
+<div style="overflow-x:auto"><table><thead><tr><th>Se a estrutura da UC…</th><th>Escolha inicial</th></tr></thead><tbody><tr><td>É temática, modular ou por resultados de aprendizagem, com durações variáveis</td><td><b>Secções personalizadas</b></td></tr><tr><td>Segue um calendário comum, semana a semana</td><td><b>Secções semanais</b></td></tr><tr><td>Concentra-se numa atividade principal</td><td><b>Atividade única</b></td></tr><tr><td>É sobretudo uma comunidade de debate em torno de um fórum</td><td><b>Atividade única com Fórum. O formato Social só se existir e estiver autorizado</b></td></tr></tbody></table></div>
+<div class="grid"><article class="card"><h3>Secções personalizadas</h3><p>Secções com títulos definidos pelo docente.</p><p><b>Cautela:</b> Evitar secções demasiado extensas ou títulos vagos.</p></article><article class="card"><h3>Secções semanais</h3><p>Uma secção por semana, a partir da data de início da UC.</p><p><b>Cautela:</b> Confirmar a data de início, os feriados e as semanas sem aulas.</p></article><article class="card"><h3>Atividade única</h3><p>Uma atividade principal como centro do espaço.</p><p><b>Cautela:</b> Não é a melhor opção para uma UC com vários módulos.</p></article><article class="card"><h3>Social</h3><p>Um fórum ocupa o lugar central.</p><p><b>Cautela:</b> Desativado por predefinição desde o Moodle 5.1.</p></article></div>
+<div class="note"><b>Princípio orientador:</b> o melhor formato é o que torna a estrutura da UC mais compreensível e navegável para os estudantes. A interface pode variar com a versão do Moodle e a configuração da instituição.</div>
+<p style="margin-top:1.5rem"><small>Síntese adaptada de <i>Formatos organizacionais no Moodle</i>, de Saleh, M. A. D.; Parreira, M. C.; Frutuoso, R. O guião e esta síntese estão sob a licença <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-pt" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a>.</small></p>
+</section>
+
 <section data-view="experimentar" hidden>
 <h2>Experimentar</h2>
-<p class="lead">Explore a biblioteca de metodologias na EON-XR e realize a atividade prática. Reserve cerca de 30 minutos.</p>
+<p class="lead">Um momento de formação para docentes: explore a biblioteca de metodologias na EON-XR e pense sobre a sua própria prática. Reserve cerca de 30 minutos.</p>
 <div class="feat"><div><h3>Comece aqui: biblioteca de metodologias</h3><p>Abre num novo separador. Se a EON-XR pedir, inicie sessão com a sua conta.</p></div><a class="btn" href="https://share.eon-xr.com/lesson/632/1169474" target="_blank" rel="noopener">Abrir na EON-XR</a></div>
 <div class="grid">
-<div class="card"><h3>Para orientar a exploração</h3><ul><li>Que objetivo de aprendizagem serve este recurso?</li><li>O que faz o estudante, além de observar?</li><li>O que adaptaria à sua unidade curricular?</li></ul></div>
-<div class="card"><h3>Atividade prática</h3><p>Desenhe um momento de aprendizagem de 15 minutos com um recurso da biblioteca.</p>
+<div class="card"><h3>Para orientar a exploração</h3><ul><li>Que metodologia conhecia menos?</li><li>Qual é o papel do docente e o do estudante?</li><li>A que desafio da sua prática poderia responder?</li></ul></div>
+<div class="card"><h3>Atividade prática</h3><p>Da biblioteca à sua prática: aprofunde uma metodologia e reflita sobre o que ela pode mudar no seu ensino.</p>
 <progress id="prog" max="5" value="0" aria-label="Progresso da atividade"></progress><div id="progtxt" aria-live="polite">0 de 5 passos</div>
-<label class="check"><input type="checkbox" id="c1">Explorar um recurso da biblioteca e rodar, ampliar e consultar as anotações.</label>
-<label class="check"><input type="checkbox" id="c2">Escrever um objetivo de aprendizagem que o recurso ajude a atingir.</label>
-<label class="check"><input type="checkbox" id="c3">Escolher uma metodologia ativa e definir a tarefa do estudante.</label>
-<label class="check"><input type="checkbox" id="c4">Decidir que evidência mostrará que o objetivo foi alcançado.</label>
-<label class="check"><input type="checkbox" id="c5">Partilhar a proposta com um colega e melhorá-la com o feedback.</label>
-<div class="row"><a class="btn" href="#planear">Registar no planeador</a></div></div>
+<label class="check"><input type="checkbox" id="c1">Explorar a biblioteca e escolher uma metodologia que queira conhecer melhor.</label>
+<label class="check"><input type="checkbox" id="c2">Explicar por palavras suas os princípios dessa metodologia.</label>
+<label class="check"><input type="checkbox" id="c3">Comparar a metodologia com a forma como ensina atualmente.</label>
+<label class="check"><input type="checkbox" id="c4">Identificar uma vantagem e uma dificuldade da sua aplicação no seu contexto.</label>
+<label class="check"><input type="checkbox" id="c5">Partilhar com um colega o que aprendeu e o que gostaria de mudar.</label>
+<div class="row"><a class="btn" href="#planear">Continuar em Planear e refletir</a></div></div>
 </div>
 </section>
 
@@ -178,7 +190,7 @@ footer{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted);
 <pre id="out"></pre><div class="row"><button class="btn" id="copy" type="button">Copiar plano</button><button class="btn alt" id="clear" type="button">Limpar</button><span id="msg" role="status"></span></div></div>
 </section>
 </main>
-<footer class="wrap">Espaço de Inovação Pedagógica · Recurso Educativo Aberto para formação e apoio a docentes. <p style="margin-top:.75rem"><b>Licença:</b> © 2026 Espaço de Inovação Pedagógica. Os textos e o esquema deste website estão disponíveis sob a licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-pt" target="_blank" rel="license noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>. Pode partilhar e adaptar, desde que indique a autoria, a licença e as alterações feitas.</p><p>A licença não abrange as plataformas, os recursos alojados na EON-XR nem as marcas EON-XR e Body Interact, que pertencem aos respetivos proprietários.</p></footer>
+<footer class="wrap">Espaço de Inovação Pedagógica · Recurso Educativo Aberto para formação e apoio a docentes. <p style="margin-top:.75rem"><b>Licença:</b> © 2026 Espaço de Inovação Pedagógica. Exceto a área Guia Moodle e o respetivo guião (CC BY-NC-SA 4.0, dos seus autores), os textos e o esquema deste website estão disponíveis sob a licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-pt" target="_blank" rel="license noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>. Pode partilhar e adaptar, desde que indique a autoria, a licença e as alterações feitas.</p><p>A licença não abrange as plataformas, os recursos alojados na EON-XR nem as marcas EON-XR e Body Interact, que pertencem aos respetivos proprietários.</p></footer>
 
 <script>
 const $=id=>document.getElementById(id);
